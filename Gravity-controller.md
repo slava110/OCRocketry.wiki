@@ -1,7 +1,7 @@
 # Info
 **Component name:** `gravitycontroller`<br>
 
-**Warning:** Altitude controller should be placed on station. Otherwise you will get error `not_on_station` everywhere!
+**Warning:** Gravity controller should be placed on station. Otherwise you will get error `not_on_station` everywhere!
 # Methods
 
 - `currentGravity():number`<br>
