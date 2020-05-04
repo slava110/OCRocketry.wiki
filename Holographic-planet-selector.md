@@ -19,6 +19,6 @@ Selected planet id or `-2147483647` if station is in warp or something went wron
 
 - `selectPlanet(planetId: number)`<br>
 Select planet manually.<br>
-**Warning:** Not tested
+**Warning:** Not tested<br>
 **Parameters:**<br>
  `planetId` - planet to select, dimension ID
