@@ -1,7 +1,7 @@
 # Info
 **Component name:** `planetselector`<br>
 
-**Warning:** A bit outdated code
+**Warning:** A bit outdated code<br>
 **Warning 2:** On space station it will still set warp controller destination, keep that in mind!
 
 # Signals
