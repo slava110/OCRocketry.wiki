@@ -26,7 +26,7 @@ Set warp destination for warp controller.<br>
 - `getDestination():number`<br>
 Get current warp destination.<br>
 **Returns:**<br>
-Destination dimension id if destination set successfully, `null, <reason>` if something went wrong
+Destination dimension id if executed successfully, `null, <reason>` if something went wrong
 
 - `getTravelCost():number`<br>
 Get warp cost (in points) to current destination.<br>
