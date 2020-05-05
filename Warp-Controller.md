@@ -47,8 +47,9 @@ Check if station is in warp currently.<br>
 **Returns:**<br>
 `true` if warping, `false` if not, `null, <reason>` if something went wrong
 
-
 - `currentPlanet():number`<br>
 Get current planet where station is located.<br>
 **Returns:**<br>
-`true` if warping, `false` if not, `null, <reason>` if something went wrong
+`true` if warping, `false` if not, `null, <reason>` if something went wrong<br>
+**Possible errors:**<br>
+`in_warp` if station is currently in warp
