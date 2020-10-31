@@ -36,4 +36,4 @@ Set laser mode.<br>
 **Returns:**<br>
 `true` if laser mode set successfully, `false, <reason>` if something went wrong<br>
 **Possible errors:**<br>
-`mode_not_found` if this mod doesn't exist
+`mode_not_found` if this mode doesn't exist
