@@ -11,8 +11,8 @@ Get mining coords.<br>
 - `setCoords(x: number, z: number)`<br>
 Set mining coords<br>
 **Parameters:**<br>
- `x` - target X
- `z` - target Z
+ `x` - target X<br>
+ `z` - target Z<br>
 **Returns:**<br>
 `true` if laser coordinates set successfully, `false, <reason>` if something went wrong
 
@@ -34,6 +34,6 @@ Current laser mode. Possible modes are: `single`, `line_x`, `line_z`, `spiral`
 - `setMode(mode:string)`<br>
 Set laser mode.<br>
 **Parameters:**<br>
- `mode` - laser mode. Possible modes are: `single`, `line_x`, `line_z`, `spiral`
+ `mode` - laser mode. Possible modes are: `single`, `line_x`, `line_z`, `spiral`<br>
 **Returns:**<br>
 `true` if laser mode set successfully, `false, <reason>` if something went wrong
