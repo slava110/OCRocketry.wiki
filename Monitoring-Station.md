@@ -8,21 +8,21 @@ Begin launch cooldown.<br>
 **Returns:**<br>
 `true` if rocket launched successfully, `false, <reason>` if something went wrong<br>
 **Possible errors:**<br>
-`rocket_not_found` if there's no rocket linked to this monitoring station<br>
+`rocket_not_found` if there's no rocket linked to this monitoring station
 
 - `launch()`<br>
 Launch rocket without cooldown.<br>
 **Returns:**<br>
 `true` if rocket launched successfully, `false, <reason>` if something went wrong<br>
 **Possible errors:**<br>
-`rocket_not_found` if there's no rocket linked to this monitoring station<br>
+`rocket_not_found` if there's no rocket linked to this monitoring station
 
 - `deconstruct()`<br>
 Deconstruct rocket.<br>
 **Returns:**<br>
 `true` if rocket deconstructed successfully, `false, <reason>` if something went wrong<br>
 **Possible errors:**<br>
-`rocket_not_found` if there's no rocket linked to this monitoring station<br>
+`rocket_not_found` if there's no rocket linked to this monitoring station
 
 - `getMissionProgress():number`<br>
 Get mission progress.<br>
