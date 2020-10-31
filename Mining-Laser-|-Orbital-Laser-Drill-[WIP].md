@@ -12,9 +12,7 @@ Get mining coords.<br>
 Set mining coords<br>
 **Parameters:**<br>
  `x` - target X<br>
- `z` - target Z<br>
-**Returns:**<br>
-`true` if laser coordinates set successfully, `false, <reason>` if something went wrong
+ `z` - target Z
 
 - `isRunning():boolean`<br>
 Check if laser is running right now.<br>
@@ -36,4 +34,6 @@ Set laser mode.<br>
 **Parameters:**<br>
  `mode` - laser mode. Possible modes are: `single`, `line_x`, `line_z`, `spiral`<br>
 **Returns:**<br>
-`true` if laser mode set successfully, `false, <reason>` if something went wrong
+`true` if laser mode set successfully, `false, <reason>` if something went wrong<br>
+**Possible errors:**<br>
+`mode_not_found` if this mod doesn't exist
